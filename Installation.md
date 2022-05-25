@@ -134,7 +134,7 @@ Configure grub
 `sudo passwd USERNAME`  
 `sudo gpasswd -a USERNAME wheel`
 
-Congratulations, you have finished the tucana manual install process.  If you setup a local repo make sure to redo it on your finished system, if you used an alternate system check the Repo Configuration page.   In the coming days I hope to add initramfs support better group adding and removal support for mercury.  Have fun
+Congratulations, you have finished the tucana manual install process.  If you setup a local repo make sure to redo it on your finished system, if you used an alternate system check the Repo Configuration page.   In the coming days I hope to add initramfs support, better group adding, removal support for mercury and locale options.  
 
 
 
