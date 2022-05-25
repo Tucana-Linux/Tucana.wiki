@@ -57,8 +57,16 @@ Get the repo from github,
 `wget https://github.com/xXTeraXx/Tucana/releases/download/v1.0-prerelease/mercury.tar.xz && tar -xvf mercury.tar.xz`  
 
 ** REMINDER **
-The Repo takes up a little under 5GB of ram, on a Live USB or Live Boot Environment EVERYTHING that is modifyed gets stored on RAM.  In short, you need MORE than 7 GB free after booting up the OS and then some to actually finish the install.  An alternate method is to run it on a different system or use another USB drive for swap space.
+The Repo takes up a little under 5GB of ram, on a Live USB or Live Boot Environment EVERYTHING that is modified gets stored on RAM.  In short, you need MORE than 7 GB free after booting up the OS and then some to actually finish the install.  An alternate method is to run it on a different system or use another USB drive for swap space.
 
 `cd mercury`
 Then run 
-`sudo python3 -m http.server` if you are on a terminal only live usb you should use screen instead to run it in the background, install [screen](https://command-not-found.com/screen), and use this command `sudo screen -dmS http python3 -m http.server`
+`sudo python3 -m http.server` if you are on a terminal only live usb you should use screen instead to run it in the background, install [screen](https://command-not-found.com/screen), and use this command `sudo screen -dmS http python3 -m http.server`  
+
+## Installing mercury and the base system
+Partition your drive
+mkfs.ext4 /dev/XXXXX
+FOr EFI also add an EFI partition
+
+Clone this repo and cd into it for a base mercury install
+`git clone https://github.com/xXTeraXx/Tucana.git && cd Tucana/mercury`
