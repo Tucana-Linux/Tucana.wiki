@@ -49,7 +49,7 @@ Windows: `py -3 -m http.server`
 
 This is a BAREBONES setup, for a much better more long-term, more maintainable setup see the repo configuration page.
 
-# Minimal Repo Setup on the Same Computer (NOT RECOMMENDED) 
+## Minimal Repo Setup on the Same Computer (NOT RECOMMENDED) 
 Install Python in your Live Enviorment, for arch it is `pacman -S python3` and for Debian based distros it is `sudo apt install python3`
 
 Get the repo from github,  
@@ -61,4 +61,4 @@ The Repo takes up a little under 5GB of ram, on a Live USB or Live Boot Environm
 
 `cd mercury`
 Then run 
-`sudo python3 -m http.server` if you are on a only ARCH  
+`sudo python3 -m http.server` if you are on a terminal only live usb you should use screen instead to run it in the background, install [screen](https://command-not-found.com/screen), and use this command `sudo screen -dmS http python3 -m http.server`
