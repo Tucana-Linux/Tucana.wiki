@@ -65,8 +65,76 @@ Then run
 
 ## Installing mercury and the base system
 Partition your drive
-mkfs.ext4 /dev/XXXXX
-FOr EFI also add an EFI partition
+`mkfs.ext4 /dev/XXXXX`
+For EFI also add an EFI partition
+`mkfs -t vfat /dev/XXXXX`
+
+Mount the main drive (efi will be mounted after base install)
+`mount /dev/XXXXX /mnt`
 
 Clone this repo and cd into it for a base mercury install
 `git clone https://github.com/xXTeraXx/Tucana.git && cd Tucana/mercury`
+
+**Change the REPO variable in the install and sync script(Edit them with a text editor)**
+
+
+Install the base package and the kernel, if you didn't mount in /mnt change the install path in the sync and install script (DO NOT ADD ANY OTHER PACKAGES)
+
+`sudo ./merury-sync`  
+`sudo ./mercury-install base linux-tucana`
+
+Then Mount the EFI Partition **If you have one**
+`sudo mkdir -p /boot/efi`
+`sudo mount /dev/XXXXXX /boot/efi`
+
+Generate the fstab file
+ 
+```
+cat > /mnt/etc/fstab << "EOF"
+# Begin /etc/fstab                                                         
+
+/dev/XXXXX     /            ext4   defaults            1     1
+# /dev/XXXXX     /            vfat   rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,utf8,errors=remount-ro  0 2
+
+# /dev/XXXXX     swap         swap     pri=1               0     0
+
+# End /etc/fstab
+EOF
+```
+You can also use UUIDs or arch's [genfstab](https://command-not-found.com/genfstab) command  
+
+# Chrooting in
+Bind mount the temporary file systems  
+
+`sudo mount --bind /dev /mnt/dev `  
+`sudo mount --bind /proc /mnt/proc `  
+`sudo mount --bind /sys /mnt/sys`
+
+Do a simple chroot (yes I know its bad but it works)  
+`sudo chroot /mnt`  
+
+Set the root password (sudo is used throughout this guide because of /usr/sbin path searching in a non login root shell)  
+`sudo passwd`
+
+Change the mercury REPO variable (yes vim is the only text editor installed out of the box deal with it, nano is in the mercury repo)
+`sudo vim /usr/bin/mercury-sync`  
+`sudo vim /usr/bin/mercury-install`  
+
+Install Grub
+**EFI**  
+`sudo grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=tucana /dev/XXXXX`  
+ 
+**Legacy**  
+`sudo grub-install --target=i386-pc /dev/XXXXX`
+Configure grub
+`grub-mkconfig -o /boot/grub/grub.cfg`
+
+**OPTIONAL Creating a new sudo user**  
+`sudo useradd -m USERNAME`  
+`sudo passwd USERNAME`  
+`sudo gpasswd -a USERNAME wheel`
+
+Congratulations, you have finished the tucana manual install process.  If you setup a local repo make sure to redo it on your finished system, if you used an alternate system check the Repo Configuration page.   In the coming days I hope to add initramfs support better group adding and removal support for mercury.  Have fun
+
+
+
