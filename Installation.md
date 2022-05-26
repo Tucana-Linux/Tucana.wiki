@@ -126,7 +126,7 @@ Install Grub
  
 **Legacy**  
 `sudo grub-install --target=i386-pc /dev/XXXXX`
-Configure grub
+**Configure grub (All systems)**
 `grub-mkconfig -o /boot/grub/grub.cfg`
 
 **OPTIONAL Creating a new sudo user**  
