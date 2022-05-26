@@ -8,7 +8,7 @@
 > Bash 5.0 + (Older versions might work but have not been tested)  
 > wget (for sync)  
 > Tar with Xz support
-TLDR: Any PC running linux cerca 2009
+TLDR: Any PC running linux made after 2009
 
   >
   
@@ -16,7 +16,7 @@ TLDR: Any PC running linux cerca 2009
 > CPU: 64 Bit CPU with AVX (For QT and Boost and OBS)  
 > Ram: 2GB DDR3 or newer  
 > Storage:20GB (for cache)  
-> TLDR: Any PC Cerca 2013  
+> TLDR: Any PC made after 2013  
 > Git
   
 > Working Linux/Unix Install with basic GNU Utils (Can Be Live, the arch live usb works great)
