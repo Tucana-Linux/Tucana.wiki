@@ -80,7 +80,7 @@ Clone this repo and cd into it for a base mercury install
 
 Install the base package and the kernel, if you didn't mount in /mnt change the install path in the sync and install script (DO NOT ADD ANY OTHER PACKAGES)
 
-`sudo ./merury-sync`  
+`sudo ./mercury-sync`  
 `sudo ./mercury-install base linux-tucana`
 
 Then Mount the EFI Partition **If you have one**
