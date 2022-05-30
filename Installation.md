@@ -36,7 +36,7 @@ This will require ANY system (including windows or mac) that can run a webserver
 Download the mercury repo from [releases](https://github.com/xXTeraXx/Tucana/releases/) (it is about 5 GB uncompressed)
 For Linux Systems you can run this command to download and uncompress the entire archive at once
 
-`wget https://github.com/xXTeraXx/Tucana/releases/download/v1.0-prerelease2/mercury.tar.xz && tar -xvf mercury.tar.xz`
+`wget https://github.com/xXTeraXx/Tucana/releases/download/v1.0-prerelease3/mercury.tar.xz.part00 && wget https://github.com/xXTeraXx/Tucana/releases/download/v1.0-prerelease3/mercury.tar.xz.part01 &&  && cat mercury.tar.xz* | tar -xvf -`
 
 From there install python ([Windows](https://www.python.org/downloads/release/python-3104/), [Mac](https://www.python.org/downloads/macos/), [Linux](https://pkgs.org/search/?q=python3))
 
@@ -54,7 +54,7 @@ Install Python in your Live Enviorment, for arch it is `pacman -S python3` and f
 
 Get the repo from github,  
 
-`wget https://github.com/xXTeraXx/Tucana/releases/download/v1.0-prerelease2/mercury.tar.xz && tar -xvf mercury.tar.xz`  
+`wget https://github.com/xXTeraXx/Tucana/releases/download/v1.0-prerelease3/mercury.tar.xz.part00 && wget https://github.com/xXTeraXx/Tucana/releases/download/v1.0-prerelease3/mercury.tar.xz.part01 &&  && cat mercury.tar.xz* | tar -xvf -`
 
 **REMINDER**  
 The Repo takes up a little under 5GB of storage space, on a Live USB or Live Boot Environment EVERYTHING that is modified gets stored on RAM.  In short, you need MORE than 7 GB of ram free after booting up the OS  to actually finish the install.  An alternate method is to run it on a different system or use another USB drive for the repo.
