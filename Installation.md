@@ -125,9 +125,15 @@ Install Grub
 `sudo grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=tucana /dev/XXXXX`  
  
 **Legacy**  
-`sudo grub-install --target=i386-pc /dev/XXXXX`
+`sudo grub-install --target=i386-pc /dev/XXXXX`  
+
+**Make Initramfs**   
+`cd /boot && mkinitramfs 5.18.0-tucana`  
+
+
 **Configure grub (All systems)**
-`grub-mkconfig -o /boot/grub/grub.cfg`
+`grub-mkconfig -o /boot/grub/grub.cfg`  
+
 
 **OPTIONAL Creating a new sudo user**  
 `sudo useradd -m USERNAME`  
