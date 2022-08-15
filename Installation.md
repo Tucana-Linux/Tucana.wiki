@@ -16,6 +16,10 @@ TLDR: Any PC made after 2006
   
 
 # Installation
+# Repo
+Before installing make sure to setup a repo on a separate pc or on the install PC, the install cannot proceed without it 
+
+
 ## "Burning" The ISO
 
 The ISO can be 'burned' onto a USB flash drive or a disc using a program like rufus for windows, or Etcher for linux.  You can also use ventoy, the iso has full efi support and does NOT support persistent storage (Data will be wiped after a reboot).  
