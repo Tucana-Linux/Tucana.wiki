@@ -57,4 +57,4 @@ Untar the files, note if you have made modifications to already existing package
 
 **On the clients**  
 Run mercury-update  
-` sudo mercury-update `
+` sudo mercury-sync && sudo mercury-update `
