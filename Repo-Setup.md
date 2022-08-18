@@ -22,6 +22,8 @@ Arch
 
 Download the latest version of the Repo from the [releases page](https://github.com/xXTeraXx/Tucana/releases/) and untar it by running this command
 
+` wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.aa && wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.ab `
+
 ` cat mercury.tar.* | tar -xzvf - `
 
 Change the directory into the repo
@@ -42,3 +44,17 @@ Run the script in screen
 ` sudo screen -dmS web ./repo-start `
 
 You have to run this every time that the server starts up, or make a systemd service to do that, when the Tucana installer asks for the repo URL put in your server http://server-ip:port
+
+# Updating
+
+Download the latest version of the repo    
+  
+` wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.aa && wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.ab `
+
+Untar the files, note if you have made modifications to already existing packages, this WILL overwrite them
+
+` cat mercury.tar.* | tar -xzvf - `
+
+**On the clients**  
+Run mercury-update  
+` sudo mercury-update `
