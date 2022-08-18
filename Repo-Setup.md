@@ -11,7 +11,7 @@ To begin install **screen** and **python3** on whatever machine you are going to
 Debian/Ubuntu (apt pkg manager)
 ` sudo apt install python3 screen `  
 
-Arch  
+Arch 
 ` sudo pacman -S python3 screen `
 
 
