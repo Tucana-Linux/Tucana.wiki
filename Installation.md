@@ -34,6 +34,8 @@ Once you boot up the ISO, you will have to partition your disk.  You can do this
 
 To start the installation process open up a terminal and run `sudo ./tucana-installer.sh` be careful with all of your options, most of them will NOT give you a second try, if the installation fails for whatever reason make sure that you are connected to internet BEFORE starting (It pulls mercury-install and sync from github) and that your repo can be reached.  If the installation fails **reboot** and try again.
 
+**Note** - The getting dependencies step for packages might take a little bit, and is dependent on the single-threaded performance of your CPU, if it's stuck there, give it up to 10 minutes before stopping the process.
+
 # Using a separate home directory or different locale
 
 Home: Install using the normal procedure once booted, edit the /etc/fstab file and add   
