@@ -24,7 +24,7 @@ Download the latest version of the Repo from the [releases page](https://github.
 
 ` wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.aa && wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.ab `
 
-` cat mercury.tar.* | tar -xzvf - `
+` cat mercury-tucana-2.3.tar.* | tar -xzvf - `
 
 Change the directory into the repo
 
@@ -53,7 +53,7 @@ Download the latest version of the repo
 
 Untar the files, note if you have made modifications to already existing packages, this WILL overwrite them
 
-` cat mercury.tar.* | tar -xzvf - `
+` cat mercury-tucana-2.3.* | tar -xzvf - `
 
 **On the clients**  
 Run mercury-update  
