@@ -18,3 +18,6 @@ Then restart your display manager (or reboot)
 You need to add the flathub repo, run this command  
 ` flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo `  
 Then logout and log back in and it should work
+
+# Library not found (Could not find _____.so)
+File an issue immediately, it will be fixed quickly
