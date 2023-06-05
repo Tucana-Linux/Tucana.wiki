@@ -16,5 +16,5 @@ Then restart your display manager (or reboot)
 
 # Gnome Store Empty
 You need to add the flathub repo, run this command  
-` flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo `
+` flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo `  
 Then logout and log back in and it should work
