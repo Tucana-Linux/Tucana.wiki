@@ -3,7 +3,7 @@ Run the installer in "Grub 2 Mode" not normal mode, or flash it directly to a US
 
 # Module not found during install
 This is a **harmless** error and does not affect the install in any way.  If you want modules to be included in your initrd run this command after install  
-`sudo mercury-reinstall linux-tucana`        
+`cd /boot && sudo mkinitramfs $(uname -r) && sudo grub-mkconfig -o /boot/grub/grub.cfg`        
   
 # No wallpaper & icons in Desktop environments  
 This is a known issue and easy to solve, run this command  
