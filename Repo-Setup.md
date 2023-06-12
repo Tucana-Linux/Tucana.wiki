@@ -77,5 +77,5 @@ Every weekly update will ship with a tar.xz with 2 folders, packages, and depend
 `sudo ./rebuild-repo.sh
 
 Wait until that is complete and start the repo server back up, on the Tucana Systems run  
-`sudo mercury-update`   
+`sudo mercury-sync && sudo mercury-update`   
 To update the systems
