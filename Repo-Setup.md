@@ -22,7 +22,7 @@ Arch
 
 Download the latest version of the Repo from the [releases page](https://github.com/xXTeraXx/Tucana/releases/) and untar it by running this command
 
-` wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.aa && wget https://github.com/xXTeraXx/Tucana/releases/download/v1.1/mercury.tar.xz.ab `
+` wget https://github.com/xXTeraXx/Tucana/releases/download/v2.3/mercury-tucana-2.3.tar.xz.aa && wget https://github.com/xXTeraXx/Tucana/releases/download/v2.3/mercury-tucana-2.3.tar.xz.ab && https://github.com/xXTeraXx/Tucana/releases/download/v2.3/mercury-tucana-2.3.tar.xz.ac && wget https://github.com/xXTeraXx/Tucana/releases/download/v2.3/mercury-tucana-2.3.tar.xz.ad  `
 
 ` cat mercury-tucana-2.3.tar.* | tar -xzvf - `
 
