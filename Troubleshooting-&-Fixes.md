@@ -24,6 +24,7 @@ File an issue immediately, it will be fixed quickly
 
 # Steam not launching/infinitely loading QR Code
 Sometimes the SSL certificates on your machine get out of date, to fix it run these commands to regenerate the certs and update the trust  
+` sudo mercury-reinstall p11-kit `  
 ` sudo make-ca -r `  
 ` sudo update-ca-trust `   
 And relaunch steam
