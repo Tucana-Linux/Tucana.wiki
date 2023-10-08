@@ -9,7 +9,7 @@ There should be a file named ```depends``` in the **root** directory of the pack
 In the root directory should be a folder with the same name of the package and the tar.  Inside that should be any files containing metadata. This folder is also representative of the root filesystem, here is an example tree
 ```template.tar.xz
 - template
-- depends
+ -- depends
  -- usr
   ---lib
     ---- libpackage.so.1
