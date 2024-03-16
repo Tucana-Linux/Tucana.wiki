@@ -45,3 +45,6 @@ Home: Install using the normal procedure once booted, edit the /etc/fstab file a
 to get your uuid do sudo blkid
 
 Locales: There is no support for adding locales at this time
+
+## Sudo password for ISO
+The Sudo password for the iso is 'tucana'
