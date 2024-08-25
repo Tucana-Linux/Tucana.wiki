@@ -34,8 +34,8 @@ The repo MUST be hand-inputted, we currently have 1 mirror with more coming. Of 
 
 Here is a list of mirrors
 
-Stable
+Stable  
 https://ftp2.osuosl.org/pub/tucana-linux/stable/mercury/
 
-Development
+Development  
 https://ftp2.osuosl.org/pub/tucana-linux/development/mercury/
