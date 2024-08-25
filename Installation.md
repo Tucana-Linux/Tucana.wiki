@@ -22,29 +22,20 @@ Before installing make sure to setup a repo on a separate pc or on the install P
 
 ## "Burning" The ISO
 
-The ISO can be 'burned' onto a USB flash drive or a disc using a program like rufus for windows, or Etcher for linux.  You can also use ventoy, the iso has full efi support and does NOT support persistent storage (Data will be wiped after a reboot).  
+The ISO can be 'burned' onto a USB flash drive or a disc using a program like rufus for windows, or Etcher for linux.  Ventoy **might** work it is very hit or miss, the iso has full UEFI support, but no secure boot, and does NOT support persistent storage (Data will be wiped after a reboot).  
 
 ## Simple Install
 
-The installer as of version 1.0 is a bit buggy, in the future I hope to have a ncurses/dialog based installer or even a calamares installer if I get around to making the modules (calamares is in the repo).  
+Tucana now uses a Calamares based installer. Simply open the 'Install System' program on the desktop or the favorites tab and get to installing.
 
-First things first, boot up the iso, if you don't know how there are many guides on youtube or other places for every machine from a baked potato from 2004 all the way to systems/motherboards that came out yesterday, figure it out.  
+Choosing a repo:
 
-Once you boot up the ISO, you will have to partition your disk.  You can do this using cfdisk or gparted (On the live disk)
+The repo MUST be hand-inputted, we currently have 1 mirror with more coming. Of course you can always host your own.
 
-To start the installation process open up a terminal and run `sudo ./tucana-installer.sh` be careful with all of your options, most of them will NOT give you a second try, if the installation fails for whatever reason make sure that you are connected to internet BEFORE starting (It pulls mercury-install and sync from github) and that your repo can be reached.  If the installation fails **reboot** and try again.
+Here is a list of mirrors
 
-**Note** - The getting dependencies step for packages might take a little bit, and is dependent on the single-threaded performance of your CPU, if it's stuck there, give it up to 10 minutes before stopping the process.
+Stable
+https://ftp2.osuosl.org/pub/tucana-linux/stable/mercury/
 
-# Using a separate home directory or different locale
-
-Home: Install using the normal procedure once booted, edit the /etc/fstab file and add   
-
-`UUID=$UUIDGOESHERE      /home           ext4            rw,relatime     0 2`
-
-to get your uuid do sudo blkid
-
-Locales: There is no support for adding locales at this time
-
-## Sudo password for ISO
-The Sudo password for the iso is 'tucana'
+Development
+https://ftp2.osuosl.org/pub/tucana-linux/development/mercury/
