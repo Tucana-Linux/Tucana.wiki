@@ -23,3 +23,6 @@ Temporary Fix:
 2. Click the Settings Cog on the far right in line with the play button
 3. Input this for the 'Launch Command' ```LD_PRELOAD="" %command%```
 
+# What is Repo Chooser?
+Read https://github.com/rahulc07/Tucana/wiki/Installation
+
