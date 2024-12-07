@@ -16,12 +16,6 @@ Then logout and log back in and it should work
 # Library not found (Could not find _____.so)
 File an issue immediately, it will be fixed quickly
 
-# Steam games fail to launch/ Play button says launching for a moment and goes back to Play
-This will be fixed at somepoint, I think it's a dependency problem
-Temporary Fix:
-1. Click on the game that fails to launch
-2. Click the Settings Cog on the far right in line with the play button
-3. Input this for the 'Launch Command' ```LD_PRELOAD="" %command%```
 
 # What is Repo Chooser?
 Read https://github.com/rahulc07/Tucana/wiki/Installation
