@@ -18,7 +18,4 @@ In the root directory should be a folder with the same name of the package and t
 ```
 
 ## Postinst and other metadata
-```postinst``` -  Run immediately after installation of a package and after updating a package. DO NOT use this for 'super-base' packages like glibc as those packages are first installed in a limited mercury environment without post-install support.
-```postupdate``` - Run only after an update, you can use this for 'super-base' packages.
-```prerm``` - **Not Functional Yet** Will be run before removing a package
-```postrm`` - **Not Functional Yet** Will be run after removing a package
+```postinst``` -  Run after installation of a package and it's dependencies, as well as after updating a package. DO NOT use this for 'super-base' packages like glibc as those packages are first installed in a limited mercury environment.
