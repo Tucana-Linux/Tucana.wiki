@@ -8,7 +8,7 @@ This is a **harmless** error and does not affect the install in any way.  If you
 `cd /boot && sudo mkinitramfs $(uname -r) && sudo grub-mkconfig -o /boot/grub/grub.cfg`        
  
 
-# Gnome Store Empty
+# Gnome Store/Discover Empty
 You need to add the flathub repo, run this command  
 ` flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo `  
 Then logout and log back in and it should work
