@@ -37,10 +37,10 @@ Here is a list of mirrors
 
 **When the Tucana Repo Chooser pops up input one of the following**
 
-Stable
+Stable  
 https://repo.tucanalinux.org/stable/mercury  
 https://ftp2.osuosl.org/pub/tucana-linux/stable/mercury/  
 
-Development
+Development  
 https://repo.tucanalinux.org/development/mercury  
 https://ftp2.osuosl.org/pub/tucana-linux/development/mercury/  
