@@ -38,7 +38,7 @@ Here is a list of mirrors
 **When the Tucana Repo Chooser pops up input one of the following**
 
 Stable  
-https://repo.tucanalinux.org/stable/mercury  /   
+https://repo.tucanalinux.org/stable/mercury/     
 https://ftp2.osuosl.org/pub/tucana-linux/stable/mercury/  
 
 Development  
